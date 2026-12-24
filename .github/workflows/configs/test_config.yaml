@@ -194,6 +194,8 @@ runner_mapping:
     default: a5-4
   tests/e2e/pull_request/four_card/test_glm5_3_flash_hif8\.py$:
     default: a5-4
+  tests/e2e/pull_request/four_card_a5/pool/test_deepseek_v4_1_pool\.py$:
+    default: a5-8
   tests/e2e/pull_request/one_card:
     default: a2-1
     310p: 310p-1
@@ -223,6 +225,9 @@ partition:
   a5-2:
     runner_label: linux-a5-2
     count: 1
+  a5-8:
+    runner_label: linux-a5-8
+    count: 3
   310p-1:
     runner_label: linux-aarch64-310p-1
     count: 2
